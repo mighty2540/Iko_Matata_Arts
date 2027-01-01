@@ -32,8 +32,7 @@ const products = [
         name: "Floating-Hippo",
         category: "Animal",
         
-        price: 3000,
-        imageUrl:"/Floating-Hippo.jpeg"
+        price: 3000,      imageUrl:"/Floating-Hippo.jpeg"
     },
     {
         id : 6,

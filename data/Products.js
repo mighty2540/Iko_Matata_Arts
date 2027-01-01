@@ -18,21 +18,21 @@ const products = [
         name: "Kanga",
         category: "Bird",
         price: 4000,
-        imageUrl:"/Kanga"
+        imageUrl:"/Kanga.jpeg"
     },
     {
         id : 4,
         name: "Zebra",
         category: "Animal",
         price: 100000,
-        imageUrl:"/zebra.jpeg"
+        imageUrl:"/Zebra.jpeg"
     },
     {
         id : 5,
         name: "Floating-Hippo",
         category: "Animal",
-        
-        price: 3000,      imageUrl:"/Floating-Hippo.jpeg"
+        price: 3000,      
+        imageUrl:"/Floating-Hippo.jpeg"
     },
     {
         id : 6,
